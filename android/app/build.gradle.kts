@@ -20,8 +20,8 @@ android {
         // price-observation queries use window functions, which need 3.25.
         minSdk = 30
         targetSdk = 37
-        versionCode = 26
-        versionName = "1.10.7"
+        versionCode = 27
+        versionName = "1.10.8"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 

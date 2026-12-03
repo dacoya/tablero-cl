@@ -26,6 +26,7 @@ import cl.tablero.core.data.query
 import cl.tablero.core.data.recordFailure
 import cl.tablero.core.data.sinceLastReview
 import cl.tablero.core.data.stores
+import cl.tablero.core.data.unsyncedStores
 import cl.tablero.core.data.watchAlerts
 import cl.tablero.core.scrape.Http
 import cl.tablero.core.scrape.Site
@@ -38,9 +39,9 @@ import cl.tablero.core.scrape.updateStores
  * catalogue the scrape workflow publishes, swapped in with the user's own
  * tables kept. With a store named: that one store scraped here on the phone,
  * for the ones the workflow cannot reach (Cloudflare blocks its servers on
- * some). After a sync that brought a new catalogue, the stores it could not
- * update are scraped here too when Prefs.scrapeFailed is on. The phone never
- * scrapes every store. A sync keeps a phone-scraped
+ * some). After a sync that brought a new catalogue, every store it did not
+ * bring up to date (unsyncedStores) is scraped here too, all at once. A sync
+ * keeps a phone-scraped
  * store's rows while they are newer than the workflow's (carryUserState).
  */
 class UpdateWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
@@ -65,10 +66,11 @@ class UpdateWorker(context: Context, params: WorkerParameters) : CoroutineWorker
         val synced = if (wanted != null) null else sync(db, notes)
         val targets = when {
             wanted != null -> sites().filter { it.name == wanted }
-            // A new catalogue: the stores it could not update, scraped here if the user wants that.
-            synced != null && app.prefs.scrapeFailed.value -> {
-                val failed = db.read { conn -> stores(conn).filter { it["last_success"] == 0L }.map { it["name"] } }
-                sites().filter { it.name in failed }
+            // A new catalogue: the stores it did not bring up to date, scraped here.
+            synced != null -> {
+                val all = sites()
+                val unsynced = db.read { unsyncedStores(it, all.map(Site::name)) }
+                all.filter { it.name in unsynced }
             }
             else -> emptyList()
         }
@@ -150,6 +152,8 @@ class UpdateWorker(context: Context, params: WorkerParameters) : CoroutineWorker
             ingest = { store, records -> db.writeBlocking { ingestStore(it, store, records) } },
             recordFailure = { store -> db.writeBlocking { recordFailure(it, store) } },
             scrape = { crawl(it, http::fetchHtml) },
+            // Every store at the same time: each is a different host.
+            workers = targets.size,
             onFailure = { store, reason -> notes += "$store: $reason${why(store)}" },
             onProgress = { done, total, products, store ->
                 setProgressAsync(workDataOf(KEY_DONE to done, KEY_TOTAL to total,

@@ -8,7 +8,7 @@ import java.net.HttpURLConnection
 import java.net.URL
 import java.util.zip.GZIPInputStream
 
-/** The catalogue the scrape workflow publishes daily (.github/workflows/scrape.yml). */
+/** The catalogue the scrape workflow publishes weekly (.github/workflows/scrape.yml). */
 const val CATALOG_URL = "https://github.com/dacoya/tablero-cl/releases/download/data/tablero.db.gz"
 
 /** Cursor holding the newest scrape of the catalogue last applied, so an unchanged one is skipped. */
@@ -150,4 +150,22 @@ private fun keepNewerStores(conn: SQLiteConnection) {
          WHERE op.store $inKept""")
     conn.execSQL("INSERT INTO main.scrape_run SELECT * FROM old.scrape_run WHERE store $inKept")
     conn.execSQL("DROP TABLE temp.kept")
+}
+
+/** A store scraped this long before the newest scrape was left out of that run. */
+const val STALE_SECONDS = 24 * 60 * 60L
+
+/**
+ * Of `names` (the stores the phone can scrape), those the catalogue did not
+ * bring up to date: missing from it, last scrape failed or never ran, or last
+ * scraped more than STALE_SECONDS before the newest scrape in it.
+ */
+fun unsyncedStores(conn: SQLiteConnection, names: Collection<String>): Set<String> {
+    val rows = stores(conn).associateBy { it["name"] as String }
+    val newest = rows.values.mapNotNull { it["last_scrape"] as Long? }.maxOrNull() ?: 0L
+    return names.filterTo(mutableSetOf()) { name ->
+        val row = rows[name] ?: return@filterTo true
+        val last = row["last_scrape"] as Long?
+        row["last_success"] != 1L || last == null || last < newest - STALE_SECONDS
+    }
 }

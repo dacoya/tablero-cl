@@ -1,12 +1,12 @@
 name: scrape
 
-# Daily scrape. Publishes two rolling release assets:
+# Weekly scrape. Publishes two rolling release assets:
 #   tablero.db.gz       lean copy the app downloads
 #   tablero-full.db.gz  full copy the next run starts from (keeps price history
 #                       and every BGG row, which the lean copy drops)
 on:
   schedule:
-    - cron: "0 7 * * *"   # 04:00 in Chile in summer, 03:00 in winter
+    - cron: "0 7 * * 0"   # Sundays, 04:00 in Chile in summer, 03:00 in winter
   workflow_dispatch:
 
 permissions:

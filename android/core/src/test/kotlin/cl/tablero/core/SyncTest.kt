@@ -97,3 +97,17 @@ class SyncTest {
         }
     }
 }
+
+/** Stores a sync leaves behind: failed, never scraped, stale, or missing. */
+class UnsyncedStoresTest {
+    @Test
+    fun picksFailedStaleMissingAndNeverScraped() {
+        val c = BundledSQLiteDriver().open(":memory:").also { initDb(it) }
+        val day = cl.tablero.core.data.STALE_SECONDS
+        c.exec("INSERT INTO store(name) VALUES ('ok'), ('fail'), ('stale'), ('never')")
+        c.exec("INSERT INTO scrape_run(store, ts, n_products, success) VALUES ('ok', ?, 1, 1), ('fail', ?, NULL, 0), ('stale', ?, 1, 1)",
+            10 * day, 10 * day, 8 * day)
+        val got = cl.tablero.core.data.unsyncedStores(c, listOf("ok", "fail", "stale", "never", "missing"))
+        assertEquals(setOf("fail", "stale", "never", "missing"), got)
+    }
+}

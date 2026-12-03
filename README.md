@@ -17,7 +17,7 @@ no puede scrapear, rankings de BoardGameGeek y la copia que importa la app).
 ## App Android
 
 `android/` es una app personal. Un workflow de GitHub Actions
-(`.github/workflows/scrape.yml`) scrapea todas las tiendas una vez al día (07:00 UTC, 04:00 en Chile en verano)
+(`.github/workflows/scrape.yml`) scrapea todas las tiendas una vez por semana, los domingos (07:00 UTC, 04:00 en Chile en verano)
 y publica la base en el release `data`; la app la descarga al abrirse, al tirar
 la pantalla hacia abajo o con **Sincronizar** (solo si cambió), y
 conserva lo tuyo (seguimiento, colección, carrito, favoritas, despachos) y las
@@ -41,10 +41,10 @@ mismos fixtures que la versión Python.
   entre tiendas para el menor total con despacho, y copia la lista.
 - **Ajustes**: **Tiendas** (grilla de tiendas: favoritas primero, luego las que
   fallaron, marcadas en rojo; **Sincronizar** descarga el catálogo; dentro de cada tienda,
-  **Actualizar** la scrapea desde el teléfono), **Actualizar las que fallaron**
-  (tras un catálogo nuevo, scrapea en el teléfono las tiendas que fallaron), avisos, valores por defecto de las
-  listas, importar/exportar la base. El teléfono nunca scrapea todas las
-  tiendas: solo la que abres.
+  **Actualizar** la scrapea desde el teléfono), avisos, valores por defecto de las
+  listas, importar/exportar la base. Tras un catálogo nuevo, el teléfono scrapea
+  solo, todas a la vez, las tiendas que el catálogo no trajo al día (fallaron,
+  faltan o quedaron atrasadas).
 
 El teléfono puede scrapear 48 de las 50 tiendas. `calabozotienda` y `araucania`
 quedan "solo PC": desde esta red no se pudo guardar ninguna página suya para
