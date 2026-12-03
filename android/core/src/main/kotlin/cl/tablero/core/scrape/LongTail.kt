@@ -206,16 +206,6 @@ fun guildreams(html: Element): List<Scraped> = cards(html.findAll("div", cls = "
     )
 }
 
-/** WooCommerce/Woodmart, like updown but with the card class on the whole item. */
-fun ludipuerto(html: Element): List<Scraped> = cards(html.findAll("div", cls = "product-grid-item")) { item ->
-    val title = item.find("h3", cls = "wd-entities-title") ?: return@cards null
-    val (orig, curr) = wooPrices(item.find("span", cls = "price")).let { (o, c) -> norm(o, c) }
-    Scraped(
-        title = txt(title), url = url(title.find("a", where = hasHref)), originalPrice = orig, currentPrice = curr,
-        stockStatus = stockCls(item.classes(), curr), image = img(item),
-    )
-}
-
 fun cafe2d6(html: Element): List<Scraped> = cards(html.findAll("li", cls = "item")) { item ->
     val title = item.find("h3") ?: return@cards null
     var orig: String? = null

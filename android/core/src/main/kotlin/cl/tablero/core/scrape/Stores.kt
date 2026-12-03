@@ -101,7 +101,7 @@ val PARSERS: Map<String, Parser> = mapOf(
     "kaiojuegos" to ::kaiojuegos,
     "magicsur" to ::magicsur,
     "guildreams" to ::guildreams,
-    "ludipuerto" to ::ludipuerto,
+    "ludipuerto" to { parseProductBlock(it, baseUrl = "https://www.ludipuerto.cl") },
     "jugones" to ::jugones,
     "cafe2d6" to ::cafe2d6,
     "buho" to ::buho,

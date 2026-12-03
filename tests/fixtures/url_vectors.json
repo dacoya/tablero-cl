@@ -252,22 +252,22 @@
   "url": "https://gatoarcano.cl/product-category/juegos-de-mesa/?jsf=epro-archive-products&pagenum=3"
  },
  {
-  "base_url": "https://www.ludipuerto.cl/categoria-producto/juegos-de-mesa",
-  "pagination": "woo",
+  "base_url": "https://www.ludipuerto.cl/juegos-de-mesa",
+  "pagination": "page_param",
   "page": 1,
-  "url": "https://www.ludipuerto.cl/categoria-producto/juegos-de-mesa"
+  "url": "https://www.ludipuerto.cl/juegos-de-mesa"
  },
  {
-  "base_url": "https://www.ludipuerto.cl/categoria-producto/juegos-de-mesa",
-  "pagination": "woo",
+  "base_url": "https://www.ludipuerto.cl/juegos-de-mesa",
+  "pagination": "page_param",
   "page": 2,
-  "url": "https://www.ludipuerto.cl/categoria-producto/juegos-de-mesa/page/2/"
+  "url": "https://www.ludipuerto.cl/juegos-de-mesa?page=2"
  },
  {
-  "base_url": "https://www.ludipuerto.cl/categoria-producto/juegos-de-mesa",
-  "pagination": "woo",
+  "base_url": "https://www.ludipuerto.cl/juegos-de-mesa",
+  "pagination": "page_param",
   "page": 3,
-  "url": "https://www.ludipuerto.cl/categoria-producto/juegos-de-mesa/page/3/"
+  "url": "https://www.ludipuerto.cl/juegos-de-mesa?page=3"
  },
  {
   "base_url": "https://www.magicsur.cl/15-juegos-de-mesa-magicsur-chile",

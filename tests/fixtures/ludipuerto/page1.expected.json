@@ -1,322 +1,242 @@
 [
   {
-    "title": "¡A Prueba de Retos!",
-    "original_price": "$29.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/a-prueba-de-retos/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2024/07/a-prueba-de-retos-300x300.webp"
-  },
-  {
-    "title": "7 Wonders Duel",
+    "title": "Azul Duel",
     "original_price": "$26.990",
     "current_price": null,
     "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/7-wonders-duel/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2021/07/7-Wonders-Duel-300x300.webp"
+    "url": "https://www.ludipuerto.cl/azul-duel",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/75918183/resize/200/200?1776649850"
+  },
+  {
+    "title": "Dados Pato Mar",
+    "original_price": "$13.990",
+    "current_price": null,
+    "stock_status": null,
+    "url": "https://www.ludipuerto.cl/dados-pato-mar",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/75918613/resize/200/200?1776652097"
+  },
+  {
+    "title": "Póquer de Bichos",
+    "original_price": "$15.990",
+    "current_price": null,
+    "stock_status": null,
+    "url": "https://www.ludipuerto.cl/poquer-de-bichos",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/75943467/resize/200/200?1776721783"
   },
   {
     "title": "Abalone Go",
     "original_price": "$12.990",
     "current_price": null,
     "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/abalone-go/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2025/05/Abalon-Go-300x300.webp"
+    "url": "https://www.ludipuerto.cl/abalone-go",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/75943742/resize/200/200?1776722485"
   },
   {
-    "title": "Akropolis",
-    "original_price": "$24.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/akropolis/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2023/08/akropolis-300x300.webp"
-  },
-  {
-    "title": "ALAKABLAST",
-    "original_price": "$12.990",
-    "current_price": "$10.990",
-    "stock_status": "Oferta",
-    "url": "https://www.ludipuerto.cl/producto/alakablast/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2022/07/alakablast-300x300.png.webp"
-  },
-  {
-    "title": "AMIGOS DE MIERDA",
-    "original_price": "$15.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/amigos-de-mierda/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2022/06/amigos-de-mierda-e1654799071804-300x300.webp"
-  },
-  {
-    "title": "AMIGOS DE MIERDA 2",
-    "original_price": "$15.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/amigos-de-mierda-2/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2022/06/amigos-de-mierda-2-e1657159923163-300x300.webp"
-  },
-  {
-    "title": "Anarchy Pancakes",
-    "original_price": "$15.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/anarchy-pancakes/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2024/08/Anarchy-Pancakes-1-300x300.webp"
-  },
-  {
-    "title": "ARKHAM HORROR RPG STARTER SET EL ABISMO INSACIABLE",
-    "original_price": "$34.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/arkham-horror-rpg-starter-set-el-abismo-insaciable/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2025/04/ARKHAM-HORROR-RPG-STARTER-SET-EL-ABISMO-INSACIABLE-300x300.webp"
-  },
-  {
-    "title": "Arte Moderno",
-    "original_price": "$24.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/arte-moderno/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2024/05/arte-moderno-300x300.webp"
-  },
-  {
-    "title": "Aventureros al Tren Norte America",
-    "original_price": "$44.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/aventureros-al-tren-norte-america/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2023/12/Aventureros-al-Tren-Norte-America-300x300.webp"
-  },
-  {
-    "title": "Azul",
-    "original_price": "$39.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/azul/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2021/02/Azul-juego-de-mesa-300x300.webp"
-  },
-  {
-    "title": "Azul Duel",
-    "original_price": "$26.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/azul-duel/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2025/05/Azul-Duel-1-300x300.webp"
-  },
-  {
-    "title": "AZUL MASTER CHOCOLATIER",
-    "original_price": "$44.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/azul-master-chocolatier/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2025/11/azul-master-choc-300x300.webp"
-  },
-  {
-    "title": "Bananagrams",
-    "original_price": "$16.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/bananagrams/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2022/11/bananagrams-1-300x300.webp"
-  },
-  {
-    "title": "Bandida",
-    "original_price": "$12.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/bandida/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2024/08/Bandida-300x300.webp"
-  },
-  {
-    "title": "Bang! El juego de dados",
+    "title": "Piles",
     "original_price": "$19.990",
     "current_price": null,
     "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/bang-el-juego-de-dados/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2021/02/GFD0167_4-300x300.png.webp"
+    "url": "https://www.ludipuerto.cl/piles",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/75958820/resize/200/200?1776788296"
   },
   {
-    "title": "Bang! Explosión de Dados",
-    "original_price": "$44.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/bang-explosion-de-dados/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2025/12/bang-explosion-de-dados-300x300.webp"
-  },
-  {
-    "title": "Barking Kittens",
+    "title": "El Abejorro Tramposo",
     "original_price": "$15.990",
     "current_price": null,
     "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/barking-kittens/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2023/12/Barking-Kittens-300x300.webp"
-  },
-  {
-    "title": "Beez",
-    "original_price": "$39.990",
-    "current_price": "$37.990",
-    "stock_status": "Oferta",
-    "url": "https://www.ludipuerto.cl/producto/beez/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2021/09/Beez-e1632964232162-300x300.webp"
-  },
-  {
-    "title": "Bounty Hunters",
-    "original_price": "$19.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/bounty-hunters/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2024/07/Bounty-Hunters-300x300.webp"
-  },
-  {
-    "title": "BrainBox Animales",
-    "original_price": "$16.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/brainbox-animales/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2022/11/BrainBox-Animales-300x300.webp"
-  },
-  {
-    "title": "BrainBox Dinosaurios",
-    "original_price": "$16.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/brainbox-dinosaurios/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2024/07/BrainBox-Dinosaurios-1-300x300.webp"
-  },
-  {
-    "title": "Brick Like This",
-    "original_price": "$19.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/brick-like-this/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2025/11/brick-like-this-300x300.webp"
-  },
-  {
-    "title": "Burger ¡Ya!",
-    "original_price": "$11.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/burger-ya/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2024/10/Burger-¡Ya-300x300.webp"
+    "url": "https://www.ludipuerto.cl/el-abejorro-tramposo",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76012701/resize/200/200?1776885407"
   },
   {
     "title": "Burrito Battle Pack",
     "original_price": "$10.990",
     "current_price": null,
     "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/burrito-battle-pack/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2023/12/burritos-300x300.webp"
+    "url": "https://www.ludipuerto.cl/burrito-battle-pack",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76013056/resize/200/200?1776885885"
+  },
+  {
+    "title": "Corruptia",
+    "original_price": "$21.990",
+    "current_price": null,
+    "stock_status": null,
+    "url": "https://www.ludipuerto.cl/corruptia",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76015367/resize/200/200?1776889277"
+  },
+  {
+    "title": "Fantasma Blitz",
+    "original_price": "$17.990",
+    "current_price": null,
+    "stock_status": null,
+    "url": "https://www.ludipuerto.cl/fantasma-blitz",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76015693/resize/200/200?1776889839"
+  },
+  {
+    "title": "Telestrations Refresh",
+    "original_price": "$29.990",
+    "current_price": null,
+    "stock_status": null,
+    "url": "https://www.ludipuerto.cl/telestrations-refresh",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76015954/resize/200/200?1776890467"
+  },
+  {
+    "title": "Amigos de Mierda",
+    "original_price": "$14.990",
+    "current_price": null,
+    "stock_status": null,
+    "url": "https://www.ludipuerto.cl/amigos-de-mierda",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76016370/resize/200/200?1776891321"
+  },
+  {
+    "title": "Amigos de Mierda 2",
+    "original_price": "$14.990",
+    "current_price": null,
+    "stock_status": null,
+    "url": "https://www.ludipuerto.cl/amigos-de-mierda-2",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76016511/resize/200/200?1776891580"
+  },
+  {
+    "title": "Cortex Challenge",
+    "original_price": "$16.990",
+    "current_price": null,
+    "stock_status": null,
+    "url": "https://www.ludipuerto.cl/cortex-challenge",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76016867/resize/200/200?1776892295"
+  },
+  {
+    "title": "La Isla Prohibida",
+    "original_price": "$24.990",
+    "current_price": null,
+    "stock_status": null,
+    "url": "https://www.ludipuerto.cl/la-isla-prohibida",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76018936/resize/200/200?1776895238"
+  },
+  {
+    "title": "Cortex Challenge 2",
+    "original_price": "$16.990",
+    "current_price": null,
+    "stock_status": null,
+    "url": "https://www.ludipuerto.cl/cortex-challenge-2",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76019295/resize/200/200?1776895947"
+  },
+  {
+    "title": "El Laberinto Magico",
+    "original_price": "$34.990",
+    "current_price": null,
+    "stock_status": null,
+    "url": "https://www.ludipuerto.cl/el-laberinto-magico",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76019645/resize/200/200?1776896791"
+  },
+  {
+    "title": "Story Cubes Star Wars",
+    "original_price": "$14.990",
+    "current_price": null,
+    "stock_status": null,
+    "url": "https://www.ludipuerto.cl/story-cubes-star-wars",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76019912/resize/200/200?1776897414"
+  },
+  {
+    "title": "Throw Throw Burrito",
+    "original_price": "$27.990",
+    "current_price": null,
+    "stock_status": null,
+    "url": "https://www.ludipuerto.cl/throw-throw-burrito",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76020407/resize/200/200?1776898500"
+  },
+  {
+    "title": "Rhino Hero",
+    "original_price": "$14.990",
+    "current_price": null,
+    "stock_status": null,
+    "url": "https://www.ludipuerto.cl/rhino-hero",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76020812/resize/200/200?1776899148"
+  },
+  {
+    "title": "Taco Gatito Pizza",
+    "original_price": "$12.990",
+    "current_price": null,
+    "stock_status": null,
+    "url": "https://www.ludipuerto.cl/taco-gatito-pizza",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76021279/resize/200/200?1776899988"
+  },
+  {
+    "title": "King of Monster Island",
+    "original_price": "$59.990",
+    "current_price": null,
+    "stock_status": null,
+    "url": "https://www.ludipuerto.cl/king-of-monster-island",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76021385/resize/200/200?1776900246"
   },
   {
     "title": "Cacao Juego de Mesa",
     "original_price": "$24.990",
     "current_price": null,
     "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/cacao-juego-de-mesa/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2024/03/Cacao-Juego-de-Mesa-300x300.webp"
+    "url": "https://www.ludipuerto.cl/cacao-juego-de-mesa",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76253833/resize/200/200?1777654076"
   },
   {
     "title": "Carcassonne Amazonas",
-    "original_price": "$28.990",
+    "original_price": "$26.990",
     "current_price": null,
     "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/carcassonne-amazonas/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2024/03/Carcassonne-Amazonas-300x300.webp"
+    "url": "https://www.ludipuerto.cl/carcassonne-amazonas",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76253922/resize/200/200?1777654546"
   },
   {
-    "title": "Carcassonne Colinas y ovejas 2da edición",
-    "original_price": "$15.990",
+    "title": "Dobble Bluey",
+    "original_price": "$16.990",
     "current_price": null,
     "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/carcassonne-colinas-y-ovejas-2da-edicion/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2023/05/Carcassonne-Colinas-y-ovejas-2da-edicion-300x300.webp"
+    "url": "https://www.ludipuerto.cl/dobble-bluey",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76254162/resize/200/200?1777655602"
   },
   {
-    "title": "CARCASSONNE EXPANSION: LA ABADIA Y EL ALCALDE (2DA EDICION)",
-    "original_price": "$17.990",
+    "title": "No Game Over",
+    "original_price": "$19.990",
     "current_price": null,
     "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/carcassonne-expansion-la-abadia-y-el-alcalde-2da-edicion/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2021/04/CARCASSONNE-XPANSION-LA-ABADIA-Y-EL-ALCALDE-300x300.webp"
+    "url": "https://www.ludipuerto.cl/no-game-over",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76254514/resize/200/200?1777656768"
   },
   {
-    "title": "Carcassonne Mercados y Puentes",
-    "original_price": "$15.990",
+    "title": "Expedicion A 5X",
+    "original_price": "$19.990",
     "current_price": null,
     "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/carcassonne-mercados-y-puentes/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2023/05/Carcassonne-mercados-y-puentes-300x300.webp"
+    "url": "https://www.ludipuerto.cl/expedicion-a-5x",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76254715/resize/200/200?1777658412"
   },
   {
-    "title": "Carcassonne: La Princesa y el Dragon",
-    "original_price": "$15.990",
+    "title": "Next Station: London",
+    "original_price": "$16.990",
     "current_price": null,
     "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/carcassonne-la-princesa-y-el-dragon/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2022/08/carcassonne-princesadragon-e1660333025756-300x300.webp"
+    "url": "https://www.ludipuerto.cl/next-station-london",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76254743/resize/200/200?1777658807"
   },
   {
-    "title": "CATAN BASICO AMPLIACIÓN 5-6 JUGADORES",
-    "original_price": "$25.990",
+    "title": "Tanxi",
+    "original_price": "$34.990",
     "current_price": null,
     "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/catan-basico-expansion-5-6-jugadores/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2021/04/CATAN-BASICO-AMPLIACION-5-6-JUGADORES-1-300x300.webp"
+    "url": "https://www.ludipuerto.cl/tanxi-juego-de-mesa",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76255397/resize/200/200?1777662488"
   },
   {
-    "title": "Catan El Duelo",
-    "original_price": "$24.990",
+    "title": "Decisiones de Mierda",
+    "original_price": "$14.990",
     "current_price": null,
     "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/catan-el-duelo/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2022/07/Catan-el-duelo1-300x300.webp"
+    "url": "https://www.ludipuerto.cl/decisiones-de-mierda",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76255413/resize/200/200?1777662629"
   },
   {
-    "title": "Catan El Duelo Expansión Eras Oscuras Eras Doradas",
-    "original_price": "$24.990",
+    "title": "Paleo",
+    "original_price": "$44.990",
     "current_price": null,
     "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/catan-el-duelo-expansion-eras-oscuras-eras-doradas/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2023/05/Catan-El-Duelo-Expansion-Eras-Oscuras-Eras-Doradas-1-300x300.webp"
-  },
-  {
-    "title": "Catan el Juego de Cartas",
-    "original_price": "$11.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/catan-el-juego-de-cartas/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2023/05/Catan-el-juego-de-cartas-1-300x300.jpg"
-  },
-  {
-    "title": "Catan Energías",
-    "original_price": "$59.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/preventa-catan-energias/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2025/01/Catan-Energias-300x300.webp"
-  },
-  {
-    "title": "Catan Navegantes Ampliación 5-6 jugadores",
-    "original_price": "$27.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/catan-navegantes-ampliacion-5-6-jugadores/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2022/08/catan-navegantes-300x300.webp"
-  },
-  {
-    "title": "Catan Navegantes Expansión",
-    "original_price": "$35.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/catan-navegantes-expansion/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2021/07/Catan-navegantes-expansion-2-300x300.webp"
-  },
-  {
-    "title": "Catan Piratas y Exploradores Ampliación 5-6 jugadores",
-    "original_price": "$24.990",
-    "current_price": null,
-    "stock_status": null,
-    "url": "https://www.ludipuerto.cl/producto/catan-piratas-y-exploradores-ampliacion-5-6-jugadores/",
-    "image": "https://www.ludipuerto.cl/wp-content/uploads/2023/05/Catan-Piratas-y-Exploradores-Ampliacion-5-6-jugadores-1-300x300.webp"
+    "url": "https://www.ludipuerto.cl/paleo-juego-de-mesa",
+    "image": "https://cdnx.jumpseller.com/ludipuerto2/image/76255467/resize/200/200?1777662899"
   }
 ]

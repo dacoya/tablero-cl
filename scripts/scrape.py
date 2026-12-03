@@ -43,7 +43,6 @@ from .bespoke import (
     fillerplace,
     ludoteka,
     ludopia,
-    ludipuerto,
     magicsur,
     manahouse,
     piedrabruja,
@@ -226,6 +225,8 @@ winterland = _bs_grid('https://www.winterland.cl')
 
 # Jumpseller product-block grid, same shape as vudugaming and zonaxgamers.
 boardkingdom = partial(_parse_product_block, base_url='https://www.boardkingdom.cl')
+# Moved off WooCommerce to Jumpseller in late 2026.
+ludipuerto = partial(_parse_product_block, base_url='https://www.ludipuerto.cl')
 # By keyword: positionally the URL landed in `html`, and every call died on
 # 'str' object has no attribute 'find_all' -- unseen while the store is offline.
 playkingdom = partial(_parse_product_block_simple, base_url='https://playkingdom.cl')
@@ -267,7 +268,7 @@ sites = [
     {'name': 'vudugaming',       'base_url': 'https://www.vudugaming.cl/juegos-de-mesa',                         'parser': vudugaming,       'pagination': 'page_param'},
     {'name': 'piedrabruja',      'base_url': 'https://piedrabruja.cl/collections/juegos-de-mesa',                'parser': piedrabruja,      'pagination': 'shopify'},
     {'name': 'gatoarcano',       'base_url': 'https://gatoarcano.cl/product-category/juegos-de-mesa',            'parser': gatoarcano,       'pagination': 'gatoarcano'},
-    {'name': 'ludipuerto',       'base_url': 'https://www.ludipuerto.cl/categoria-producto/juegos-de-mesa',      'parser': ludipuerto,       'pagination': 'woo'},
+    {'name': 'ludipuerto',       'base_url': 'https://www.ludipuerto.cl/juegos-de-mesa',                         'parser': ludipuerto,       'pagination': 'page_param'},
     {'name': 'magicsur',         'base_url': 'https://www.magicsur.cl/15-juegos-de-mesa-magicsur-chile',         'parser': magicsur,         'pagination': 'page_param'},
     {'name': 'gameofmagictienda','base_url': 'https://www.gameofmagictienda.cl/collection/juegos-de-mesa',       'parser': gameofmagictienda,'pagination': 'page_param'},
     {'name': 'top8',             'base_url': 'https://www.top8.cl/collection/juegos-de-mesa',                    'parser': top8,             'pagination': 'page_param'},

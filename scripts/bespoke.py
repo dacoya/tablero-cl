@@ -202,26 +202,6 @@ def piedrabruja(html):
 
 
 
-def ludipuerto(html):
-    """WooCommerce/Woodmart. Same container structure as updown but different item class."""
-    res = []
-    for item in (html.find_all('div', class_='product-grid-item') if html else []):
-        try:
-            t_elem = item.find('h3', class_='wd-entities-title')
-            if not t_elem:
-                continue
-            orig, curr = _norm(*_woo_prices(item.find('span', class_='price')))
-            stock = _stock_cls(item.get('class', []), curr)
-            res.append({
-                'title': _txt(t_elem), 'original_price': orig, 'current_price': curr,
-                'stock_status': stock, 'url': _url(t_elem.find('a', href=True)),
-                'image': _img(item),
-            })
-        except Exception as e:
-            print(f"  [ludipuerto] skipping item: {e}")
-    return res
-
-
 def magicsur(html):
     res = []
     for item in (html.find_all('article', class_='product-miniature') if html else []):
